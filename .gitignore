@@ -1,0 +1,31 @@
+# Gradle and Kotlin build output
+.gradle/
+.kotlin/
+build/
+out/
+
+# Local IDE and SDK settings
+.idea/
+*.iml
+*.ipr
+*.iws
+local.properties
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Local captures and reports. Reviewed samples belong in fixtures/.
+/sessions/
+/captures/
+/reports/
+
+# JVM crash diagnostics and OS metadata
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+.DS_Store
+Thumbs.db

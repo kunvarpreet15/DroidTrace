@@ -1,0 +1,239 @@
+Statistics since last charge:
+  System starts: 0, currently on battery: false
+  Estimated battery capacity: 3000 mAh
+  Time on battery: 0ms (0.0%) realtime, 0ms (--%) uptime
+  Time on battery screen off: 0ms (--%) realtime, 0ms (--%) uptime
+  Time on battery screen doze: 0ms (--%)
+  Total run time: 17s 198ms realtime, 17s 198ms uptime
+  Discharge: 0 mAh
+  Screen off discharge: 0 mAh
+  Screen doze discharge: 0 mAh
+  Screen on discharge: 0 mAh
+  Device light doze discharge: 0 mAh
+  Device deep doze discharge: 0 mAh
+  Start clock time: 2026-12-18-18-01-03
+  Screen on: 0ms (--%) 0x, Interactive: 0ms (--%)
+  Screen brightnesses: (no activity)
+  Connectivity changes: 6
+
+  CONNECTIVITY POWER SUMMARY START
+  Logging duration for connectivity statistics: 0ms 
+  Cellular Statistics:
+     Cellular kernel active time: 0ms (--%)
+     Cellular Sleep time:  0ms (--%)
+     Cellular Idle time:   0ms (--%)
+     Cellular Rx time:     0ms (--%)
+     Cellular Tx time:     0ms (--%)
+     Active Cellular Radio Access Technology Breakdown:
+       (no activity)
+     Cellular data received: 0B
+     Cellular data sent: 0B
+     Cellular packets received: 0
+     Cellular packets sent: 0
+     Cellular Radio Access Technology: (no activity)
+     Cellular Rx signal strength (RSRP): (no activity)
+  Wifi Statistics:
+     Wifi kernel active time: 0ms (--%)
+     WiFi Scan time:  0ms (--%)
+     WiFi Sleep time:  0ms (--%)
+     WiFi Idle time:   0ms (--%)
+     WiFi Rx time:     0ms (--%)
+     WiFi Tx time:     0ms (--%)
+     Wifi data received: 0B
+     Wifi data sent: 0B
+     Wifi packets received: 0
+     Wifi packets sent: 0
+     Wifi states: (no activity)
+     Wifi supplicant states: (no activity)
+     Wifi Rx signal strength (RSSI): (no activity)
+  GPS Statistics:
+     GPS signal quality (Top 4 Average CN0):
+      poor (less than 20 dBHz): 0ms (--%) 
+      good (greater than 20 dBHz): 0ms (--%) 
+  CONNECTIVITY POWER SUMMARY END
+
+  Bluetooth total received: 0B, sent: 0B
+  Bluetooth scan time: 0ms 
+     Bluetooth Idle time:   0ms (--%)
+     Bluetooth Rx time:     0ms (--%)
+     Bluetooth Tx time:     0ms (--%)
+
+  Device battery use since last full charge
+    Amount discharged (lower bound): 0
+    Amount discharged (upper bound): 0
+    Amount discharged while screen on: 0
+    Amount discharged while screen off: 0
+    Amount discharged while screen doze: 0
+
+  PowerStatsStoreSize: 1120, BatteryStatsFileSize: 2696, BatteryStatsCheckinFileSize: 0, BatteryStatsDailyFileSize: 0
+  Estimated power use (mAh):
+    Capacity: 3000, Computed drain: 0, actual drain: 0
+    Global
+    cpu: 0.000475 apps: 0.000442 duration: 17s 127ms 
+    sensors: 0.0786 apps: 0.0786
+    GPU: 0.000250 apps: 0
+      (on battery, screen on)
+      cpu: 0.000475 apps: 0.000442 duration: 17s 127ms 
+      sensors: 0.0786 apps: 0.0786
+      GPU: 0.000250 apps: 0
+  UID u0a197: 0.0672 bg: 0.0672
+      cpu=0.0000460 cpu:bg=0.0000460 sensors=0.0671 sensors:bg=0.0671
+      (on battery, screen on) cpu=0.0000460 cpu:bg=0.0000460 sensors=0.0671 sensors:bg=0.0671
+  UID 1000: 0.0116 bg: 0.0116
+      cpu=0.000192 cpu:bg=0.000192 sensors=0.0115 sensors:bg=0.0115
+      (on battery, screen on) cpu=0.000192 cpu:bg=0.000192 sensors=0.0115 sensors:bg=0.0115
+  UID u0a190: 0.0000360 fg: 0.0000230 (10s 552ms) fgs: 0.0000130 (6s 42ms) cached: 0 (168ms)
+      cpu=0.0000360 cpu:fg=0.0000230 cpu:fgs=0.0000130
+      (on battery, screen on) cpu=0.0000360 cpu:fg=0.0000230 cpu:fgs=0.0000130
+  UID 1003: 0.0000320 bg: 0.0000320
+      cpu=0.0000320 cpu:bg=0.0000320
+      (on battery, screen on) cpu=0.0000320 cpu:bg=0.0000320
+  UID 0: 0.0000210 bg: 0.0000210
+      cpu=0.0000210 cpu:bg=0.0000210
+      (on battery, screen on) cpu=0.0000210 cpu:bg=0.0000210
+  UID u0a229: 0.0000200 fg: 0 (154ms) bg: 0.0000150 (10s 833ms) fgs: 0.00000400 (3s 281ms) cached: 0.00000100 (1s 342ms)
+      cpu=0.0000200 cpu:bg=0.0000150 cpu:fgs=0.00000400 cpu:cached=0.00000100
+      (on battery, screen on) cpu=0.0000200 cpu:bg=0.0000150 cpu:fgs=0.00000400 cpu:cached=0.00000100
+  UID u0a151: 0.0000200 fg: 0.00000100 (1s 554ms) bg: 0.00000900 (4s 288ms) cached: 0.0000100 (7s 890ms)
+      cpu=0.0000200 cpu:fg=0.00000100 cpu:bg=0.00000900 cpu:cached=0.0000100
+      (on battery, screen on) cpu=0.0000200 cpu:fg=0.00000100 cpu:bg=0.00000900 cpu:cached=0.0000100
+  UID u0a154: 0.0000150 bg: 0.00000800 fgs: 0.00000700 (7s 677ms) cached: 0 (680ms)
+      cpu=0.0000150 cpu:bg=0.00000800 cpu:fgs=0.00000700
+      (on battery, screen on) cpu=0.0000150 cpu:bg=0.00000800 cpu:fgs=0.00000700
+  UID u0a174: 0.0000140 bg: 0.0000110 fgs: 0.00000200 (2s 971ms) cached: 0.00000100 (1s 536ms)
+      cpu=0.0000140 cpu:bg=0.0000110 cpu:fgs=0.00000200 cpu:cached=0.00000100
+      (on battery, screen on) cpu=0.0000140 cpu:bg=0.0000110 cpu:fgs=0.00000200 cpu:cached=0.00000100
+  UID 1036: 0.0000110 bg: 0.0000110
+      cpu=0.0000110 cpu:bg=0.0000110
+      (on battery, screen on) cpu=0.0000110 cpu:bg=0.0000110
+  UID u0a185: 0.0000110 bg: 0.0000110 (7s 224ms) cached: 0 (1s 192ms)
+      cpu=0.0000110 cpu:bg=0.0000110
+      (on battery, screen on) cpu=0.0000110 cpu:bg=0.0000110
+  UID 1001: 0.00000700 fg: 0.00000700 (16s 602ms) cached: 0 (187ms)
+      cpu=0.00000700 cpu:fg=0.00000700
+      (on battery, screen on) cpu=0.00000700 cpu:fg=0.00000700
+  UID u0a150: 0.00000500 bg: 0.00000300 fgs: 0.00000200 (6s 31ms) cached: 0 (2s 114ms)
+      cpu=0.00000500 cpu:bg=0.00000300 cpu:fgs=0.00000200
+      (on battery, screen on) cpu=0.00000500 cpu:bg=0.00000300 cpu:fgs=0.00000200
+  UID u0a146: 0.00000400 bg: 0.00000400 (5s 351ms) fgs: 0 (582ms) cached: 0 (2s 498ms)
+      cpu=0.00000400 cpu:bg=0.00000400
+      (on battery, screen on) cpu=0.00000400 cpu:bg=0.00000400
+  UID 2000: 0.00000300 bg: 0.00000300 (37ms) cached: 0 (2s 370ms)
+      cpu=0.00000300 cpu:bg=0.00000300
+      (on battery, screen on) cpu=0.00000300 cpu:bg=0.00000300
+  UID 1073: 0.00000200 bg: 0.00000200
+      cpu=0.00000200 cpu:bg=0.00000200
+      (on battery, screen on) cpu=0.00000200 cpu:bg=0.00000200
+  UID 1002: 0.00000100 fg: 0.00000100 (16s 550ms) cached: 0 (261ms)
+      cpu=0.00000100 cpu:fg=0.00000100
+      (on battery, screen on) cpu=0.00000100 cpu:fg=0.00000100
+  UID 1027: 0.00000100 fg: 0.00000100 (16s 381ms) cached: 0 (413ms)
+      cpu=0.00000100 cpu:fg=0.00000100
+      (on battery, screen on) cpu=0.00000100 cpu:fg=0.00000100
+  UID u0a169: 0.00000100 bg: 0.00000100 fgs: 0 (3s 56ms) cached: 0 (1s 920ms)
+      cpu=0.00000100 cpu:bg=0.00000100
+      (on battery, screen on) cpu=0.00000100 cpu:bg=0.00000100
+
+  Resource Power Manager Stats
+
+  CPU scaling:  policy0: 1 2 policy1: 1 2 policy2: 1 2 policy3: 1 2
+
+  1000:
+    Wake lock UwbServiceCore:mUwbWakeLock realtime
+    Wake lock *job*r/@usagestats_mapping@android/com.android.server.usage.UsageStatsIdleService realtime
+    Wake lock WiredAccessoryManager realtime
+    Wake lock *location*:GnssLocationProvider realtime
+    Wake lock *job*r/android/com.android.server.timezonedetector.HomeTimeZoneDetectorJobService realtime
+    Wake lock time_detector realtime
+    Wake lock *job*r/android/com.android.server.notification.NotificationHistoryJobService realtime
+    Wake lock *location*:PsdsDownload realtime
+    Wake lock *launch* realtime
+    Wake lock NetworkStats realtime
+    Wake lock *job*r/com.android.settings/.sim.receivers.SimSlotChangeService realtime
+    Wake lock *telephony-radio* realtime
+    Wake lock *job*r/@class com.android.server.healthconnect.migration.MigrationStateChangeJob@android/com.android.server.healthconnect.HealthConnectDailyService realtime
+    Wake lock *job*r/@SettingsProviderJobsNamespace@com.android.providers.settings/.WriteFallbackSettingsFilesJobService realtime
+    Wake lock *job*r/@com.android.server.appwidget.AppWidgetServiceImpl.ReportWidgetEventsJob@android/com.android.server.appwidget.ReportWidgetEventsJob realtime
+    Wake lock NtpTimeHelper realtime
+    Wake lock NotificationManagerService:post:android realtime
+    Wake lock NetworkTimeUpdateService realtime
+    Wake lock GnssVisibilityControl realtime
+    Wake lock SyncLoopWakeLock realtime
+    Wake lock *job*r/com.android.settings/.sim.PrimarySubscriptionListChangedService realtime
+    Job @class com.android.server.healthconnect.migration.MigrationStateChangeJob@android/com.android.server.healthconnect.HealthConnectDailyService: (not used)
+    Job @SettingsProviderJobsNamespace@com.android.providers.settings/.WriteFallbackSettingsFilesJobService: (not used)
+    Job android/com.android.server.notification.NotificationHistoryJobService: (not used)
+    Job @com.android.server.appwidget.AppWidgetServiceImpl.ReportWidgetEventsJob@android/com.android.server.appwidget.ReportWidgetEventsJob: (not used)
+    Job com.android.settings/.sim.receivers.SimSlotChangeService: (not used)
+    Job com.android.settings/.sim.PrimarySubscriptionListChangedService: (not used)
+    Job @usagestats_mapping@android/com.android.server.usage.UsageStatsIdleService: (not used)
+    Job android/com.android.server.timezonedetector.HomeTimeZoneDetectorJobService: (not used)
+    Sensor 0: (not used)
+    Apk com.android.location.fused:
+      (nothing executed)
+    Apk com.android.settings:
+      (nothing executed)
+    Apk com.android.emulator.multidisplay:
+      Service com.android.emulator.multidisplay.MultiDisplayService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+    Apk com.android.localtransport:
+      (nothing executed)
+    Apk com.android.keychain:
+      (nothing executed)
+    Apk com.android.providers.settings:
+      (nothing executed)
+    Apk android:
+      (nothing executed)
+    Apk com.android.dynsystem:
+      (nothing executed)
+
+Per process state tracking available: true
+Total cpu time reads: 0
+Batching Duration (min): 0
+All UID cpu time reads since the later of device start or stats reset: 8
+UIDs removed since the later of device start or stats reset: 0
+Currently mapped isolated uids:
+  1037->1000 (ref count = 1)
+
+BatteryStats constants:
+    track_cpu_active_cluster_time=true
+    kernel_uid_readers_throttle_time=1000
+    external_stats_collection_rate_limit_ms=600000
+    battery_level_collection_delay_ms=300000
+    procstate_change_collection_delay_ms=60000
+    max_history_size=4194304
+    max_history_buffer_kb=128
+    battery_charged_delay_ms=900000
+    battery_charging_enforce_level=90
+    per_uid_modem_power_model=modem_activity_info_rx_tx
+    phone_on_external_stats_collection=true
+    reset_while_plugged_in_minimum_duration_hours=47
+
+CPU power brackets; cluster/freq in MHz(avg current in mA):
+    0: 0/0(0.0), 0/0(0.0), 1/0(0.0), 1/0(0.0), 2/0(0.0), 2/0(0.0), 3/0(0.0), 3/0(0.0)
+x86_cpu_energy_attribution enabled: true
+
+CPU wakeup stats:
+  Config:
+    wakeup_stats_retention_ms=+1d0h0m0s0ms
+    wakeup_matching_window_ms=+1s0ms
+    waking_activity_retention_ms=+5m0s0ms
+  
+  Irq device map:
+    Loaded from xml resource: 0x117000f
+    Map:
+      rtc0: [Alarm]
+  
+  Recent waking activity:
+    Subsystem Sensor:
+      -12s527ms: u0a197 [PER ], 
+      -13s951ms: u0a197 [PERU], 
+  
+  Current proc-state map (39):
+    1000:PER , 1001:PER , 1002:PER , 1027:PER , 1037:NONE, 1068:PER , 1073:PER , 2000:CEM , u0a104:CEM , u0a108:BFGS, u0a114:BFGS, u0a117:CEM , u0a123:CEM , u0a129:CEM , u0a132:CEM , u0a145:CEM , u0a146:BTOP, u0a147:BFGS, u0a148:CEM , u0a149:RCVR, u0a150:BFGS, u0a151:CEM , u0a152:BFGS, u0a154:BFGS, u0a156:BTOP, u0a169:BFGS, u0a174:BFGS, u0a179:CEM , u0a185:IMPB, u0a190:BFGS, u0a197:PER , u0a199:BFGS, u0a210:PER , u0a213:CEM , u0a215:CEM , u0a217:BTOP, u0a225:BFGS, u0a227:CEM , u0a229:BTOP
+  
+  Wakeup events:
+  Attribution stats:
+    Total: 0
+
