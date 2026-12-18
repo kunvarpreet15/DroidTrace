@@ -28,14 +28,9 @@ class SubprocessAdbTransport internal constructor(
         vararg args: String,
     ): ShellResult {
         val remote = remoteCommand(command, args)
-        // The final printf succeeds even if the remote command fails. A nonzero adb
-        // exit then means the transport failed, including on shells without shell v2.
-        val invocation = shellArgs(serial, "( $remote ); printf '\\n%d' \$?")
+        val invocation = shellArgs(serial, withExitStatus(remote))
         val (stdout, stderr) = runAdb(invocation) { it.readText() }
-        val separator = stdout.lastIndexOf('\n')
-        val status = stdout.substring(separator + 1).toIntOrNull()
-        if (separator < 0 || status == null) throw IOException("Missing remote exit status from adb shell")
-        return ShellResult(stdout.substring(0, separator), stderr, status)
+        return parseShellResult(stdout, stderr)
     }
 
     override fun stream(
@@ -86,27 +81,6 @@ private fun shellArgs(
 ): List<String> {
     require(serial.isNotBlank()) { "Device serial must not be blank" }
     return listOf("-s", serial, "shell", "-T", "-n", remote)
-}
-
-// ProcessBuilder separates host arguments, but Android's shell parses the remote string again.
-private fun remoteCommand(
-    command: String,
-    args: Array<out String>,
-): String {
-    require(command.isNotBlank()) { "Command must not be blank" }
-    return (listOf(command) + args).joinToString(" ") {
-        require('\u0000' !in it) { "Shell arguments cannot contain NUL" }
-        "'" + it.replace("'", "'\\''") + "'"
-    }
-}
-
-private val whitespace = Regex("\\s+")
-
-private fun parseDevice(line: String): Device? {
-    val fields = line.trim().split(whitespace)
-    if (fields.size < 2 || line.startsWith("List of devices attached") || line.startsWith("*")) return null
-    val metadata = fields.drop(2).associate { it.substringBefore(':') to it.substringAfter(':') }
-    return Device(fields[0], DeviceState.fromAdb(fields[1]), metadata["model"], metadata["product"], metadata["device"])
 }
 
 // Keep diagnostics bounded for long-running streams while draining the entire pipe.

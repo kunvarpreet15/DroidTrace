@@ -6,14 +6,14 @@ where memory grew, when frames slowed down, and whether the battery data
 supports a drain estimate. Each finding will link back to the device output
 that explains it.
 
-**Current status.** The build, scenario model, unit tests and first
-emulator captures are in place. The CLI and desktop app print startup messages.
+**Current status.** The Kotlin libraries can list devices, run shell commands
+and filter live logcat records. The CLI and desktop app print startup messages.
 Recording and analysis are still in development.
 
 ## Build and test
 
 Install JDK 21 and run the Gradle wrapper from the project root. The first
-build downloads dependencies. The current tests run without an Android SDK,
+build downloads dependencies. The default tests run without an Android SDK,
 emulator or connected device.
 
 ```sh
@@ -30,6 +30,31 @@ tests and ktlint across all eight modules.
 | `./gradlew ktlintFormat` | Apply automatic formatting fixes |
 | `./gradlew :cli:run` | Check the CLI entry point |
 | `./gradlew :desktop:run` | Check the desktop entry point |
+
+## ADB transports
+
+`SubprocessAdbTransport` invokes the installed `adb` executable.
+`SocketAdbTransport` connects directly to an existing ADB server at
+`127.0.0.1:5037`. Start the server with `adb start-server` if needed.
+Both implement `AdbTransport`.
+
+```kotlin
+import droidtrace.adbcore.SocketAdbTransport
+
+suspend fun listSerials(): List<String> =
+    SocketAdbTransport().listDevices().map { it.serial }
+```
+
+The socket client uses shell v2 when available. Legacy shells merge stdout
+and stderr. For those devices, `shell()` captures the exit status using a
+marker, while `stream()` ends at EOF without a remote exit code.
+
+To test both transports on an authorized emulator, replace the example
+serial with one from `adb devices` and run in a POSIX shell.
+
+```sh
+DROIDTRACE_TEST_SERIAL=emulator-5554 ./gradlew :adb-core:test
+```
 
 ## Explore a capture
 
