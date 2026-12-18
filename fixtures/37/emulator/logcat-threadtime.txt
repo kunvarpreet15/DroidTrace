@@ -1,0 +1,11 @@
+--------- beginning of system
+12-18 18:44:36.909   685   685 V SystemServerTiming: WindowManagerServiceOnInitReady took to complete: 3ms
+12-18 18:44:36.909   685   685 D SystemServerTiming: StartInputManager
+12-18 18:44:36.909   685   685 I InputManager: Starting input manager
+--------- beginning of main
+12-18 18:44:36.924   514   514 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-18 18:44:36.957   514   514 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-18 18:44:36.962   685   786 E SystemServiceRegistry: No service published for: jobscheduler
+12-18 18:44:36.962   685   786 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: jobscheduler
+12-18 18:44:36.962   685   786 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:175)
+12-18 18:44:36.962   685   786 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$178.createService(SystemServiceRegistry.java:2788)

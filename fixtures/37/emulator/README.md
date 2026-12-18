@@ -24,3 +24,10 @@ The emulator was plugged in with zero time on battery. Settings shares UID
 1000 with other system components, so the battery dump contains system jobs
 and packages. Use it to test parsing and unavailable drain estimates. It
 cannot establish power use by Settings alone.
+
+## Logcat
+
+The separate [threadtime excerpt](logcat-threadtime.txt) comes from a later
+boot of the same emulator image. It contains selected lines in capture order
+from `adb shell logcat -d -v threadtime -t 3000`, including two buffer banners
+and the beginning of a system service exception with two stack frames.

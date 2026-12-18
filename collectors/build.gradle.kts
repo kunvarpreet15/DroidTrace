@@ -8,8 +8,8 @@ kotlin {
 }
 
 dependencies {
-    implementation(project(":adb-core"))
+    api(project(":adb-core"))
     implementation(project(":parsers"))
-    implementation(project(":diagnostics-core"))
+    api(project(":diagnostics-core"))
     testImplementation(kotlin("test"))
 }

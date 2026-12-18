@@ -1,27 +1,57 @@
-# Gradle and Kotlin build output
+# Local coding assistants
+.codex/
+.agents/
+.agent/
+.claude/
+.claude-plugin/
+.gemini/
+.cursor/
+
+# Gradle, Kotlin and Android build output
 .gradle/
 .kotlin/
 build/
 out/
+.externalNativeBuild/
+.cxx/
+app/release/
 
 # Local IDE and SDK settings
 .idea/
+.vscode/
+.fleet/
 *.iml
 *.ipr
 *.iws
 local.properties
+/gradle/gradle-daemon-jvm.properties
 
-# Local credentials
+# Local credentials and signing material
+.aws/
+.ssh/
+.gnupg/
+.android/
 .env
 .env.*
 !.env.example
 *.jks
 *.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+/adbkey
+/adbkey.pub
 
 # Local captures and reports. Reviewed samples belong in fixtures/.
 /sessions/
 /captures/
 /reports/
+/logs/
+/adb.log
+/logcat*.txt
+/session.json
+/*.perfetto-trace
 
 # JVM crash diagnostics and OS metadata
 hs_err_pid*.log
@@ -29,3 +59,10 @@ replay_pid*.log
 *.hprof
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Local project workspaces
+design/
+replica/
+tools/

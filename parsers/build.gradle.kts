@@ -8,6 +8,10 @@ kotlin {
 }
 
 dependencies {
-    implementation(project(":diagnostics-core"))
+    api(project(":diagnostics-core"))
     testImplementation(kotlin("test"))
+}
+
+sourceSets.test {
+    resources.srcDir(rootProject.file("fixtures"))
 }
