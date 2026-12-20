@@ -9,6 +9,7 @@ kotlin {
 }
 
 dependencies {
+    implementation("com.github.ajalt.clikt:clikt:5.0.3")
     implementation(project(":collectors"))
     implementation(project(":insight-engine"))
     implementation(project(":report"))

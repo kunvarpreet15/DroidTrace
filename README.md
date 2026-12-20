@@ -6,8 +6,8 @@ where memory grew, when frames slowed down, and whether the battery data
 supports a drain estimate. Each finding will link back to the device output
 that explains it.
 
-**Current status.** The Kotlin libraries can list devices, run shell commands
-and filter live logcat records. The CLI and desktop app print startup messages.
+**Current status.** The CLI can list devices and stream filtered logcat records.
+The desktop app still prints a startup message.
 Recording and analysis are still in development.
 
 ## Build and test
@@ -30,6 +30,23 @@ tests and ktlint across all eight modules.
 | `./gradlew ktlintFormat` | Apply automatic formatting fixes |
 | `./gradlew :cli:run` | Check the CLI entry point |
 | `./gradlew :desktop:run` | Check the desktop entry point |
+
+## Use the CLI
+
+Install Android SDK Platform-Tools and put `adb` on PATH or set `ANDROID_HOME`
+or `ANDROID_SDK_ROOT`. Connect one authorized device or start an emulator.
+Open Settings before running this example.
+
+```sh
+./gradlew -q :cli:run --args="devices"
+./gradlew -q :cli:run --args="logcat --package com.android.settings --tag SettingsHomepageActivity --level info"
+```
+
+All three filters are optional and combine with AND. `--tag` matches exactly,
+including case. `--level` sets the minimum severity (V, D, I, W, E, F or the
+full name, case-insensitive). `--package` looks up the main process by name
+once at startup. Restart the command after the app restarts. Tags vary by
+device, so omit `--tag` to see more output. Press Ctrl+C to stop.
 
 ## ADB transports
 

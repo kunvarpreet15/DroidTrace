@@ -48,6 +48,7 @@ signing.properties
 /captures/
 /reports/
 /logs/
+/progress
 /adb.log
 /logcat*.txt
 /session.json
